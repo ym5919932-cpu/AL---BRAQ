@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a1020">
+<title>البرق | انضم إلينا</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 1 4 14h6l-1.5 9L20 9h-6.5z"/></svg>البرق</a>
+  <a class="nav-cta" href="#apply">قدّم الآن</a>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <svg class="strike" viewBox="0 0 400 520" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+      <path pathLength="1" d="M300 0 L240 150 L290 165 L190 330 L238 342 L130 520"/>
+    </svg>
+    <h1>مكانك في البرق<br>يبدأ بنموذج واحد</h1>
+    <p>عبّئ طلبك، تراجعه الإدارة، وتوصلك النتيجة في رسالة خاصة على ديسكورد.</p>
+    <a class="btn" href="#apply">ابدأ التقديم</a>
+    <p class="live"><i></i>الطلبات تصل مباشرة لفريق المراجعة</p>
+  </section>
+
+  <section class="wrap flow" aria-label="خطوات التقديم">
+    <ol>
+      <li><b>عبّئ النموذج</b><span>اكتب بياناتك كاملة، وانسخ معرّف ديسكورد بشكل صحيح.</span></li>
+      <li><b>تُراجع الإدارة طلبك</b><span>يظهر طلبك في روم التقديمات ويقرر الفريق بالقبول أو الرفض.</span></li>
+      <li><b>تستلم الرد</b><span>تصلك النتيجة في الرسائل الخاصة. افتح الخاص من إعدادات الخصوصية حتى يوصلك.</span></li>
+    </ol>
+  </section>
+
+  <section class="wrap apply" id="apply">
+    <h2>نموذج التقديم</h2>
+    <p class="lead">كل الحقول مطلوبة. الرد يُرسل على معرّف ديسكورد الذي تكتبه هنا.</p>
+    <form id="applicationForm" novalidate>
+      <div class="grid">
+        <label>الاسم الكامل<input name="fullName" maxlength="80" autocomplete="name" required></label>
+        <div class="full login" id="loginBox"><span id="loginText">سجّل دخولك بديسكورد لتأكيد حسابك.</span><a class="btn" id="loginBtn" href="/auth/login">تسجيل الدخول بديسكورد</a></div>
+        <label>العمر<input name="age" type="number" min="13" max="99" required></label>
+        <label class="full">القسم المطلوب
+          <select name="category" required>
+            <option value="">اختر القسم</option>
+            <option>الإدارة</option><option>الإشراف</option><option>العسكرية</option><option>عضو</option><option>أخرى</option>
+          </select></label>
+        <label class="full">لماذا تريد الانضمام؟
+          <textarea name="reason" rows="5" maxlength="1200" placeholder="عرّف بنفسك وخبرتك وسبب تقديمك" required></textarea>
+          <small id="count">0 / 1200</small></label>
+      </div>
+      <button class="btn" type="submit">إرسال الطلب</button>
+      <p id="formMessage" class="message" role="status" aria-live="polite"></p>
+      <p class="privacy">نستخدم هذه البيانات لمراجعة طلبك فقط.</p>
+    </form>
+  </section>
+</main>
+
+<footer class="wrap"><span>© 2026 البرق</span><span>مجتمع البرق الرسمي</span></footer>
+<script src="app.js"></script>
+</body>
+</html>
